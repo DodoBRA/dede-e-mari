@@ -1,5 +1,5 @@
 // Mude VERSAO a cada publicação: é isso que faz os celulares pegarem a versão nova.
-const VERSAO = 'v1';
+const VERSAO = 'v2';
 const CASCA = `dm-casca-${VERSAO}`;
 const FONTES = 'dm-fontes';
 const FB = 'https://www.gstatic.com/firebasejs/12.6.0/';
